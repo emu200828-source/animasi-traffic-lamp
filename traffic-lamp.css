@@ -1,0 +1,80 @@
+body {
+    background: linear-gradient(135deg, #CBD99B, #F87B1B);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 2em;
+    border-radius: 15px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.lampu-traffic {
+    background: #333;
+    width: 120px;
+    margin: 0 auto 2em;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    border-radius: 15px;
+}
+
+.lampu {
+    width: 80px;
+    height: 80px;
+    margin: 15px auto;
+    border-radius: 50%;
+    opacity: 0.3;
+    transition: opacity 0.3s ease;
+    box-shadow: 0.3s ease;
+}
+
+.lampu.merah {
+    background: red;
+}
+
+.lampu.kuning {
+    background: yellow;
+}
+
+.lampu.hijau {
+    background: lime;
+}
+
+.lampu.nyala {
+    opacity: 1;
+    box-shadow: 0 0 30px currentColor;
+    animation: berkedip 0.5s ease-in-out;
+}
+
+@keyframes berkedip {
+    0%, 100% {transform: scale(1);}
+    50% {transform: scale(1.1);}
+}
+
+.kontrol, .kontrol-manual {
+    margin: 1em 0;
+}
+
+.tombol {
+    background-color: white;
+    border-radius: 10px;
+    border: 2px solid #F87B1B;
+    cursor: pointer;
+    padding: 10px;
+    margin-bottom: 50px;
+}
+
+#btn-merah, #btn-kuning, #btn-hijau {
+    background-color: #FFE797;
+}
+
+#mulai, #berhenti {
+    background-color: #F39F9F;
+}
