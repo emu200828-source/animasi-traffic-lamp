@@ -70,8 +70,9 @@ function nyalakanLampu(warna) {
 
 // EVENT TOMBOL BERHENTI
 tombolBerhenti.addEventListener("click", function () {
+    clearInterval(intervalOtomatis);
     matikanSemua();
-    textStatus.textContent = "Status Mati";
+    textStatus.textContent = "Status : Mati";
 });
 
 // EVENT TOMBOL MANUAL
